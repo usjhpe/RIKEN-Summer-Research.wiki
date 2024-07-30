@@ -3,7 +3,7 @@
 # Week 8 (July 22 - July 26, 2024)
 
 # Week 7 (July 15 - July 19, 2024)
-
+[Week 7-Alessio I. and Gursimran K.](https://github.com/usjhpe/RIKEN-Summer-Research/blob/main/slides/RIKEN%20Update%207.24.pdf)
 
 # Week 6 (July 8 - July 12, 2024)
 [Week 6-Alessio I. and Gursimran K.](https://github.com/usjhpe/RIKEN-Summer-Research/blob/main/slides/RIKEN%20Update%207.16.pdf)
