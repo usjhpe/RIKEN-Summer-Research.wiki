@@ -1,4 +1,6 @@
-# Week 9 (July 29 - Aug 2, 2024)
+# Final reports (June 3 - Aug 2, 2024)
+
+# APS-DNP 2024 Abstracts
 
 # Week 8 (July 22 - July 26, 2024)
 [Week 8-Alessio I. and Gursimran K.](https://github.com/usjhpe/RIKEN-Summer-Research/blob/main/slides/RIKEN%20Update%208.2.pdf)
