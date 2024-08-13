@@ -1,4 +1,4 @@
-# Final reports (June 3 - Aug 2, 2024)
+# Final report (June 3 - Aug 2, 2024)
 
 # APS-DNP 2024 Abstracts
 ## [Alessio I.](https://github.com/usjhpe/RIKEN-Summer-Research/blob/main/APS-DNP-abstracts/aillariabstract.pdf)
