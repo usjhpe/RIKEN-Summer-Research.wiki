@@ -1,6 +1,6 @@
 # Fall 2024 Meetings
 ## UConn Group Review Slides
-
+[Slides](https://github.com/usjhpe/RIKEN-Summer-Research/blob/main/slides/ZDC%20Summary%20Slides.pdf)
 ## September 24th
 
 ## September 9th
