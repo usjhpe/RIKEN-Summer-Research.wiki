@@ -1,9 +1,9 @@
-#Fall 2024 Meetings
-##UConn Group Review Slides
+# Fall 2024 Meetings
+## UConn Group Review Slides
 
-##September 24th
+## September 24th
 
-##September 9th
+## September 9th
 
 # Summer Report (June 3 - Aug 2, 2024)
 
